@@ -38,6 +38,8 @@ body {
 img {
   display: block;
   max-width: 100%;
+  /* Without this the height attribute on an img is used as a fixed pixel height. */
+  height: auto;
 }
 
 a {
