@@ -1,4 +1,4 @@
-const REVEAL_SELECTOR = ".section-head, .story-copy, .story-media img, .case, .service-list li, .brand-list li,.byline-list li, .about-copy, .about-photo, .post-cover, .mockup";
+const REVEAL_SELECTOR = ".section-head, .story-copy, .story-media img, .case, .service-list li, .byline-list li, .about-copy, .about-photo, .post-cover, .mockup";
 
 function setUpNavigation() {
   const toggle = document.querySelector(".nav-toggle");

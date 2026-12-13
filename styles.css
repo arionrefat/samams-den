@@ -478,6 +478,15 @@ h3 {
   object-position: top;
 }
 
+/* Wide banners keep their own shape so the text on them is not cropped. */
+.tile-wide.is-banner {
+  aspect-ratio: auto;
+}
+
+.is-centered {
+  object-position: center;
+}
+
 .work-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -554,48 +563,6 @@ h3 {
   font-size: 0.97rem;
 }
 
-
-/* Campaigns */
-
-.campaigns {
-  border-top: 1px solid var(--line);
-}
-
-.brand-list {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  margin-top: 56px;
-  border-top: 1px solid var(--ink);
-}
-
-.brand-list li {
-  padding: 28px 24px 8px 0;
-}
-
-.brand-list li + li {
-  padding-left: 24px;
-  border-left: 1px solid var(--line);
-}
-
-.brand-list h3 {
-  margin-top: 16px;
-  font-family: var(--serif);
-  font-size: clamp(2.4rem, 5vw, 4rem);
-  font-weight: 400;
-  letter-spacing: -0.015em;
-  line-height: 1;
-}
-
-.brand-list p:not(.story-meta) {
-  margin-top: 14px;
-  max-width: 40ch;
-  color: var(--ink-soft);
-}
-
-.brand-list .text-link {
-  margin-top: 18px;
-  font-size: 0.95rem;
-}
 
 /* Services */
 
@@ -1350,21 +1317,17 @@ a.case h3 + p {
     grid-template-columns: 1fr;
   }
 
-  .service-list,
-  .brand-list {
+  .service-list {
     grid-template-columns: 1fr;
   }
 
   .service-list li,
-  .service-list li + li,
-  .brand-list li,
-  .brand-list li + li {
+  .service-list li + li {
     padding-left: 0;
     border-left: 0;
   }
 
-  .service-list li + li,
-  .brand-list li + li {
+  .service-list li + li {
     border-top: 1px solid var(--line);
   }
 
