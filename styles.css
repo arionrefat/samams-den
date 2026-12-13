@@ -1286,13 +1286,13 @@ a.case h3 + p {
   }
 
   .hero-portrait {
-    max-width: 200px;
     order: -1;
   }
 
+  /* A square crop fills the column but keeps the headline on the first screen. */
   .hero-portrait img {
     flex: none;
-    aspect-ratio: 4 / 5;
+    aspect-ratio: 1 / 1;
   }
 
   .hero-bar {
