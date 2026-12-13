@@ -555,6 +555,37 @@ h3 {
 }
 
 
+/* Campaigns */
+
+.campaigns {
+  border-top: 1px solid var(--line);
+}
+
+.brand-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  margin-top: 56px;
+  border-top: 1px solid var(--ink);
+}
+
+.brand-list li {
+  padding: 28px 24px 8px 0;
+}
+
+.brand-list li + li {
+  padding-left: 24px;
+  border-left: 1px solid var(--line);
+}
+
+.brand-list h3 {
+  margin-top: 16px;
+  font-family: var(--serif);
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  line-height: 1;
+}
+
 /* Services */
 
 .services {
@@ -1308,17 +1339,21 @@ a.case h3 + p {
     grid-template-columns: 1fr;
   }
 
-  .service-list {
+  .service-list,
+  .brand-list {
     grid-template-columns: 1fr;
   }
 
   .service-list li,
-  .service-list li + li {
+  .service-list li + li,
+  .brand-list li,
+  .brand-list li + li {
     padding-left: 0;
     border-left: 0;
   }
 
-  .service-list li + li {
+  .service-list li + li,
+  .brand-list li + li {
     border-top: 1px solid var(--line);
   }
 
