@@ -1,0 +1,27 @@
+name: Deploy to Vercel
+
+# Vercel's own Git integration can't be used here: the repo belongs to a different
+# GitHub account than the Vercel Hobby account, so pushes deploy through the CLI instead.
+# Hobby also blocks any deploy whose commit author is not the Vercel account owner.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: vercel-production
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      VERCEL_ORG_ID: team_7DbSd4rZtb7XypobeEl9aGl7
+      VERCEL_PROJECT_ID: prj_yB6TTO36XtKiiCjpP3dcGW5i9ISv
+    steps:
+      - uses: actions/checkout@v7
+      - name: Deploy to production
+        run: npx --yes vercel@65.5.0 deploy --prod --yes --token="$VERCEL_TOKEN"
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
