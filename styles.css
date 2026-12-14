@@ -551,19 +551,6 @@ h3 {
   min-width: 0;
 }
 
-.is-text {
-  align-items: center;
-  justify-content: center;
-  background: var(--ink);
-}
-
-.case-mark {
-  font-family: var(--serif);
-  font-size: clamp(3rem, 6vw, 4.5rem);
-  color: var(--paper);
-  letter-spacing: 0.04em;
-}
-
 .case-body {
   display: flex;
   flex-direction: column;
