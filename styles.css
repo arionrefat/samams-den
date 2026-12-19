@@ -479,8 +479,17 @@ h3 {
 }
 
 /* Wide banners keep their own shape so the text on them is not cropped. */
+/* Banners keep their own shape: without this, a lone banner stretches to the copy column's height and gets cropped. */
 .tile-wide.is-banner {
   aspect-ratio: auto;
+  height: auto;
+  align-self: start;
+}
+
+.story-media .is-logo-panel {
+  object-fit: contain;
+  padding: 12%;
+  background: #fff;
 }
 
 .is-centered {
@@ -527,6 +536,10 @@ h3 {
   height: 100%;
   object-fit: cover;
   transition: transform 0.5s;
+}
+
+.is-left img {
+  object-position: left center;
 }
 
 .is-logo img {
