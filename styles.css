@@ -905,11 +905,19 @@ a.case h3 + p {
   color: rgba(243, 239, 231, 0.7);
 }
 
+/* Equal-width buttons in one row, stacked full-width on narrow screens, so they never wrap unevenly. */
 .contact-actions {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px;
+  max-width: 600px;
   margin-top: 40px;
+}
+
+@media (max-width: 560px) {
+  .contact-actions {
+    grid-template-columns: 1fr;
+  }
 }
 
 .site-footer {
