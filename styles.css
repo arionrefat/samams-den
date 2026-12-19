@@ -510,10 +510,10 @@ h3 {
   align-self: start;
 }
 
+/* A transparent logo centred in the media column, so it sits level with the copy beside it. */
 .story-media .is-logo-panel {
   object-fit: contain;
-  padding: 12%;
-  background: #fff;
+  padding: 18% 20%;
 }
 
 .is-centered {
