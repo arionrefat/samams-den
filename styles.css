@@ -452,10 +452,6 @@ h3 {
   line-height: 1.02;
 }
 
-.story-copy > p:not(.story-meta) {
-  color: var(--ink-soft);
-}
-
 .deliverables {
   margin-top: 28px;
   border-top: 1px solid var(--line);
